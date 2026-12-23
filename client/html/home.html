@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | StarkTech</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+                     <!--=======================HEADER=======================-->
+
+    <header class="bg-slate-950 text-white sticky top-0 z-50">
+        <div class="w-7xl px-8 py-5 mx-auto flex justify-between items-center">
+            <a href="../html/home.html" class="text-3xl font-bold"><span>Stark</span><span class="text-blue-600">Tech</span></a>
+            <nav class="hidden md:flex items-center gap-8 text-sm">
+                <a href="../html/home.html" class="text-blue-600">Home</a>
+                <a href="../html/project.html" class="hover:text-blue-600 transition">Projects</a>
+                <a href="../html/community.html" class="hover:text-blue-600 transition">Community</a>
+                <button id="themeBtn" class="bg-blue-600 py-2 px-4 rounded-lg hover:bg-blue-700 transition">Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+
+                        <!--=======================Main=======================-->
+    
+    <main>
+        <section id="Home" class="bg-slate-950 text-white">
+            <div class="max-w-7xl px-8 py-24 mx-auto grid md:grid-cols-2 items-center gap-12">
+                <div>
+                    <span class="font-semibold text-lg tracking-widest text-blue-500 text-sm">Technology & Inovation</span>
+                    <h1 class="font-bold text-4xl md:text-6xl max-w-md mt-3 mb-6 leading-20">Explore. Create.
+                        <span class="text-blue-600">Innovate.</span>
+                    </h1>
+                    <p class="text-slate-350 leading-7 mb-8">A community for developers, engineers and curious minds.
+                        Discover projects, share ideas and build the technology
+                        of tomorrow.</p>
+                    <div class="flex flex-wrap gap-6">
+                        <a href="../html/project.html" class="bg-blue-600 px-6 py-3 font-semibold rounded-lg hover:bg-blue-700 transition">Explore Projects</a>
+                        <a href="#About" class="border border-slate-500  px-6 py-3 font-semibold rounded-lg hover:bg-slate-800 transition">Learn More</a>
+                    </div>
+                </div>
+                <figure>
+                    <img src="../images/circuit.jpg" alt="Circuit Board" class="rounded-2xl w-full object-cover">
+                    <figcaption class="text-center text-sm mt-3 text-slate-350">Building tomorrow through technology.</figcaption> 
+                </figure>
+            </div>
+        </section>
+
+                            <!--=======================Stats=======================-->
+        
+        <section id="Stats" class="max-w-7xl mx-auto py-12 px-6">
+            <div class="grid grid-cols-2 md:grid grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl text-center shadow-sm py-6">
+                    <h2 class="text-3xl font-bold text-blue-600 mb-2">500+</h2>
+                    <p class="text-slate-350">Members</p>
+                </div>
+                <div class="bg-white rounded-xl text-center shadow-sm py-6 ">
+                    <h2 class="text-3xl font-bold text-blue-600 mb-2">120+</h2>
+                    <p>Projects</p>
+                </div>
+                <div class="bg-white rounded-xl text-center shadow-sm py-6 ">
+                    <h2 class="text-3xl font-bold text-blue-600 mb-2">35+</h2>
+                    <p>Workshops</p>
+                </div>
+                <div class="bg-white rounded-xl text-center shadow-sm py-6 ">
+                    <h2 class="text-3xl font-bold text-blue-600 mb-2">20+</h2>
+                    <p>Partners</p>
+                </div>
+            </div>
+        </section>
+
+                            <!--=======================About=======================-->
+        
+        <section id="About" class="bg-white px-6 py-20">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-3xl font-bold mb-6">About TechSphere</h1>
+                    <p class="text-slate-600 leading-7 mb-5">TechSphere is a technology community where students
+                        and professionals collaborate to develop innovative
+                        solutions to real-world problems.
+                    </p>
+                    <p class="text-slate-600 leading-8">We believe that learning by building is one of
+                        the best ways to develop technical skills.
+                    </p>
+                    <blockquote class="border-l-4 border-blue-600 pl-5 mt-8 italic text-slate-600">"Innovation distinguishes between a leader and a follower."
+                    <footer class="font-semibold text-sm not-italic">
+                        —Steve Jobs
+                    </footer>
+                        </blockquote>
+                </div>
+                <div class="bg-blue-100 px-8 py-8 rounded-2xl focus-box">
+                    <aside>
+                        <h3 class="font-bold text-xl mb-5">What We Focus On</h3>
+                        <ul class="space-y-5">
+                            <li class="flex items-center gap-3"><span class="text-blue-600 font-bold">01.</span>Artificial Intelligence</li>
+                            <li class="flex items-center gap-3"><span class="text-blue-600 font-bold">02.</span>Robotics and Automation</li>
+                            <li class="flex items-center gap-3"><span class="text-blue-600 font-bold">03</span>Web Development</li>
+                            <li class="flex items-center gap-3"><span class="text-blue-600 font-bold">04.</span>Internet of Things</li>
+                            <li class="flex items-center gap-3"><span class="text-blue-600 font-bold">05.</span>Cybersecurity</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+                                <!--===================NewsLetter=================-->  
+
+        <section id="newsLetter" class="bg-blue-700 text-white py-12">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h3 class="font-bold text-3xl mb-4">Stay Updated!</h3>
+                <p class="mb-7 text-blue-100">Subscribe to receive the latest technology news and updates.</p>
+                <form id="newsletterForm" class="=flex flex-col sm:flex-row gap-3">
+                    <input type="email" id="newsLetterMail" placeholder="Enter Your Email" required class="p-3 rounded-lg flex-1 text-slate-800 bg-white w-md focus:outline-none focus:ring-2 focus:ring-state-950">
+                    <button class="bg-slate-950 hover:bg-slate-800 px-6 py-3 rounded-lg">
+                        Subscribe
+                    </button>
+                </form>
+                <p id="newsletterMessage" class="mt-4"></p>
+            </div>
+        </section>
+    </main>
+
+            <!--===================NewsLetter=================--> 
+             
+    <footer class="w-full bg-slate-950 text-center py-5 text-slate-300">
+        <p>&copy; 2026 StarkTech.All rights reserved</p>
+        <p class="mt-1 text-sm">Explore Technology.Build the Future.</p>
+    </footer>
+    <script src="../js/all.js"></script>
+</body>
+</html>

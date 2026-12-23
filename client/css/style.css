@@ -1,0 +1,68 @@
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Smooth colour transition */
+body {
+    transition: 0.3s;
+}
+
+/* Filter buttons */
+.filter-btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.active-filter {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Project tags */
+.project-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    font-size: 12px;
+}
+
+/* Form inputs */
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #0f172a;
+    color: white;
+}
+
+body.dark-mode .bg-white,
+body.dark-mode .bg-slate-50 {
+    background-color: #1e293b;
+}
+
+body.dark-mode .text-slate-800,
+body.dark-mode .text-slate-600,
+body.dark-mode .text-slate-500 {
+    color: #e2e8f0;
+}
+
+body.dark-mode .form-input {
+    background-color: #334155;
+    color: white;
+}
+body.dark-mode .focus-box{
+    color:black
+}
+body.dark-mode .submit-box{
+    background-color: #0f172a;
+}
