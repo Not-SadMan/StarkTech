@@ -157,20 +157,3 @@ readButtons.forEach(function (button) {
 
 });
 
-
-// Event Registration
-let registerButtons = document.querySelectorAll(".register-btn");
-
-registerButtons.forEach(function (button) {
-
-    button.addEventListener("click", function () {
-
-        let name = prompt("Enter your name to register:");
-
-        if (name && name.trim() !== "") {
-            alert("Thank you, " + name + "! Your registration is successful.");
-        }
-
-    });
-
-});
