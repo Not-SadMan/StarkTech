@@ -9,34 +9,9 @@ body {
     transition: 0.3s;
 }
 
-/* Filter buttons */
-.filter-btn {
-    padding: 8px 16px;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
 .active-filter {
     background-color: #2563eb;
     color: white;
-}
-
-/* Project tags */
-.project-tag {
-    display: inline-block;
-    padding: 4px 10px;
-    border-radius: 20px;
-    background-color: #dbeafe;
-    color: #1d4ed8;
-    font-size: 12px;
-}
-
-/* Form inputs */
-.form-input {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
 }
 
 /* Dark mode */
